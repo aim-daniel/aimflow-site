@@ -1,0 +1,4 @@
+three.js (incl. GLTFLoader) · MIT License · Copyright © 2010-2026 three.js authors
+meshoptimizer decoder · MIT License · Copyright (C) 2016-2026 Arseny Kapoulkine
+
+All other code, 3D models, images and design: © 2026 AIM SOFTWARE. All rights reserved.
